@@ -9,6 +9,14 @@ sécurisé en profondeur et entièrement observable.
 
 ---
 
+## Rôle de ce dépôt & dépôts liés
+
+Ce dépôt est mon **portfolio de projets DevSecOps** : les réalisations « vitrine » (CV / LinkedIn), construites brique par brique (voir le parcours en 10 projets ci-dessous).
+
+**Dépôt lié → [`DevSecOps`](https://github.com/Lobgif/DevSecOps)** : l'app d'apprentissage **FleetTrack** et surtout mon **journal d'apprentissage transversal** (`docs/DevSecOps.md`, `docs/LINUX.md`) — où je consigne le *pourquoi* des notions (Linux, conteneurs, NFS/Samba/iSCSI/Btrfs, CI/CD, cloud…). Là-bas = *ce que j'apprends* ; ici = *les projets que je construis*.
+
+---
+
 ## Principe
 
 L'application n'est **pas** le sujet : tout le focus est sur **l'infrastructure, la
@@ -28,8 +36,8 @@ sécurité native (Shift Left), la gouvernance et l'observabilité**.
 
 | # | Projet | Stack principale | Statut |
 |---|--------|------------------|--------|
-| 00 | [Socle : Linux + Docker + Réseau + AWS](00-docker/) | Docker, Swarm, Buildx/Bake, Trivy, Cosign, AWS EC2 | 🚧 en cours |
-| 01 | [Bastion sécurisé & automatisé](01-bastion-ansible/) | Ansible, UFW, OpenSCAP, CIS | ⏳ à venir |
+| 00 | [Socle : Linux + Docker + Réseau + AWS](01-docker/) | Docker, Swarm, Buildx/Bake, Trivy, Cosign, AWS EC2 | 🚧 en cours |
+| 01 | [Bastion sécurisé & automatisé](02-bastion-ansible/) | Ansible, UFW, OpenSCAP, CIS | ⏳ à venir |
 | 02 | Pipeline CI/CD « Zero Vulnerability » | GitHub Actions / GitLab CI, Gitleaks, SonarQube, Trivy, Cosign | ⏳ à venir |
 | 03 | Hardening à l'échelle + tests | Ansible roles, Molecule, OpenSCAP | ⏳ à venir |
 | 04 | Kubernetes de poche + GitOps | K3s, Helm, Argo CD | ⏳ à venir |
