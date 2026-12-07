@@ -39,3 +39,8 @@ node_modules/
 Thumbs.db
 .idea/
 .vscode/
+
+# Brouillons / scratch (fichiers de test locaux, non versionnés)
+nos2.sh
+script.sh
+test2.txt
