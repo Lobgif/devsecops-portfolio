@@ -22,7 +22,7 @@ ton **serveur de contrôle** pour la Phase 2.
 | **Preuve** | **docker-bench-security avant/après** (score qui monte) ; image signée vérifiable ; secrets jamais gravés (scan Trivy) ; stack HA qui tient le redémarrage |
 | **Ce que le recruteur regarde** | Compréhension **profonde** des fondations conteneur/OS/réseau/cloud, pas juste « ça marche » |
 | **Prérequis** | WSL ou Linux, Docker, un compte AWS (free tier), Git |
-| **Journal** | Apprentissage détaillé consigné dans le journal `docs/DevSecOps.md` (dépôt DevSecOps) — code dans [`00-docker/`](../00-docker/) |
+| **Journal** | Apprentissage détaillé consigné dans le journal `docs/DevSecOps.md` (dépôt DevSecOps) — code dans [`../01-docker/`](../01-docker/) |
 
 ### Projet 01 — Bastion sécurisé & automatisé ⏳
 
